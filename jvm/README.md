@@ -218,6 +218,10 @@ Jackson 2 (`com.fasterxml.jackson`). De to pakkene kolliderer ikke, men Jackson 
 egne tester.
 Logback/Logstash kommer fra appen. Testprofilen bruker Logback 1.6.3 og Logstash 9.0.
 
+[Dependency submission](../.github/workflows/dependency-submission.yaml) sender
+Maven-avhengighetene fra `runtimeClasspath` i `jvm/` til GitHubs avhengighetsgraf
+ved push til `main`. Dependabot bruker grafen til sikkerhetsvarsler.
+
 ```sh
 cd jvm
 ./gradlew check
