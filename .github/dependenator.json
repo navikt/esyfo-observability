@@ -11,5 +11,5 @@
   ],
   "instructions": "- Bruk avhengighetene som workflowen installerte i `node_modules`. Hvis\n  installasjonen ble hoppet over eller feilet, oppgi hvilke kontroller du\n  ikke kunne kjøre. Ikke kjør `pnpm install`.\n- Kjør `pnpm check:contracts`, `pnpm typecheck`, `pnpm test` og `pnpm build`.\n  JVM-delen i `jvm/` testes med `./gradlew check`.",
   "profile": "pnpm",
-  "ref": "0bd49b7ad4962f840b13cd263f54ae7c0f1e7bcd"
+  "ref": "5e324b22a4f6309974fc1bc6ccd9ee3794d7b0d5"
 }
