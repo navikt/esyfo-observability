@@ -1,6 +1,6 @@
 plugins {
     base
-    kotlin("jvm") version "2.4.21" apply false
+    kotlin("jvm") version "2.5.0" apply false
 }
 
 allprojects {
@@ -18,6 +18,9 @@ subprojects {
         jvmToolchain(21)
         compilerOptions {
             jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21)
+            // Keep the published libraries consumable by the Kotlin 2.4 compiler.
+            languageVersion.set(org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_4)
+            apiVersion.set(org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_4)
             allWarningsAsErrors.set(true)
         }
         explicitApi()
