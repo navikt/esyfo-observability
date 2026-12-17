@@ -9,6 +9,8 @@ updates:
       - ".github/workflows/dependenator-automerge.yaml"
     schedule:
       interval: weekly
+      time: "00:55"
+      timezone: Europe/Oslo
     groups:
       github-actions:
         exclude-patterns:
@@ -19,6 +21,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+      time: "00:55"
+      timezone: Europe/Oslo
     groups:
       development:
         dependency-type: development
@@ -26,6 +30,8 @@ updates:
     directory: /jvm
     schedule:
       interval: weekly
+      time: "00:55"
+      timezone: Europe/Oslo
     ignore:
       - dependency-name: '@types/node'
         update-types:
