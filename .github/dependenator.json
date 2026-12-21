@@ -4,12 +4,12 @@
   "allowNais": false,
   "java": "21",
   "gradleDirectory": "jvm",
-  "command": "pnpm rebuild esbuild --ignore-pnpmfile && pnpm check:contracts && pnpm typecheck && pnpm test && pnpm build && pnpm pack:check && (cd jvm && ./gradlew check)",
+  "command": "pnpm check:contracts && pnpm typecheck && pnpm test && pnpm build && pnpm pack:check && (cd jvm && ./gradlew check)",
   "network": [
     "packages.confluent.io",
     "github-package-registry-mirror.gc.nav.no"
   ],
   "instructions": "- Bruk avhengighetene som workflowen installerte i `node_modules`. Hvis\n  installasjonen ble hoppet over eller feilet, oppgi hvilke kontroller du\n  ikke kunne kjøre. Ikke kjør `pnpm install`.\n- Kjør `pnpm check:contracts`, `pnpm typecheck`, `pnpm test` og `pnpm build`.\n  JVM-delen i `jvm/` testes med `./gradlew check`.",
   "profile": "pnpm",
-  "ref": "67c44a0c8debc9163fbad45a56508cf8e71f46a4"
+  "ref": "c075eb9caea13232eeae5088117743b18edfed99"
 }
